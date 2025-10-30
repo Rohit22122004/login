@@ -19,20 +19,20 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: update   # options: validate | update | create | create-drop
+      ddl-auto: update
     show-sql: true
     properties:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
 
-# JWT Configuration
+
 jwt:
   secret: military-secret-key-2024-ultra-secure-encryption-key
-  expiration: 3600000 # 1 hour
-  refresh-expiration: 86400000 # 24 hours
+  expiration: 3600000
+  refresh-expiration: 86400000
 
-# Security Configuration
+
 security:
   cors:
     allowed-origins: "*"
